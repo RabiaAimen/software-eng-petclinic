@@ -16,31 +16,32 @@ this repository is used only for educational purposes
 3. Open http://localhost:8080
 
 ## Repository structure
-​```
-/src                       -> application code
-/docs
-   /diagrams
-      /usecase             -> use-case diagram
-      /class               -> class diagram
-      /sequence            -> sequence diagrams 
-      /activity            -> activity diagrams 
-   /screenshots            -> screenshots of the application
-README.md                  -> read me
-​```
+
+```
+software-eng-petclinic/
+├── src/                -> code
+├── docs/
+│   ├── usecase/        -> usecase diagrams
+│   ├── class/          -> class diagrams
+│   ├── sequence/       -> sequence diagrams
+│   ├── activity/       -> activity diagrams
+│   └── screenshots/    -> screenshots of the app
+└── README.md           -> read me
+```
 
 ## Diagrams
 ### Use-case diagram
-![Use case](docs/diagrams/usecase/usecase_png.png)
+![Use case](docs/usecase/usecase_png.png)
 
 ### Class diagram
-![Class](docs/diagrams/class/classdiagram_png.png)
+![Class](docs/class/classdiagram_png.png)
 
 ### Sequence diagrams
-![Find owner](docs/diagrams/sequence/FindOwner/FindOwner_sequence.png)
-![Find vets](docs/diagrams/sequence/FindVet/FindVet_sequence.png)
+![Find owner](docs/sequence/FindOwner/FindOwner_sequence.png)
+![Find vets](docs/sequence/FindVet/FindVet_sequence.png)
 
 ### Activity diagrams
-![Find vets](docs/diagrams/activity/FindVet/FindVet_activity.png)
+![Find vets](docs/activity/FindVet/FindVet_activity.png)
 ![Find owner](docs/activity/FindOwner/findowner_activity.png)
 
 
