@@ -54,7 +54,9 @@ some stuff i noticed after only drawing the diagram :
 1. owner are composed of pets so deleting the owner would also mean the deleting of the pets
 2. the controller always take the informations from the repository 
 3. if the page number in vet tab is less than 0 of more than the max it redircts the user to the page number 1
+
 also each diagram showed me a different side of the project (use case showed why would u use this application , class diagram showed me how the code was structured and the sequence diagram the steps of the workflow of the systems in its order and how calls run between the objects , activity diagram showed the steps too but also the decisions  of the process )
+
 ### Room for improvement
 there is plenty room of imporvement :
 1. such as adding login user roles : so only authorized staff would be able to add owners 
