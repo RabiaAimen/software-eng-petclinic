@@ -36,12 +36,12 @@ README.md                  -> read me
 ![Class](docs/diagrams/class/classdiagram_png.png)
 
 ### Sequence diagrams
-![Find owner](docs/diagrams/sequence/FindOwner/FindOwner_PNG(sequence).png)
-![Find vets](docs/diagrams/sequence/FindVet/FindVet_png(sequence).png)
+![Find owner](docs/diagrams/sequence/FindOwner/FindOwner_sequence.png)
+![Find vets](docs/diagrams/sequence/FindVet/FindVet_sequence.png)
 
 ### Activity diagrams
-![Find vets](docs/diagrams/activity/FindVet/FindVet_PNG(activity).png)
-![Find owner](docs/activity/FindOwner/findowner_png(activity).png)
+![Find vets](docs/diagrams/activity/FindVet/FindVet_activity.png)
+![Find owner](docs/activity/FindOwner/findowner_activity.png)
 
 
 ## Conclusions
@@ -50,9 +50,9 @@ Overall the code was organized in clear parts (it was seperated into three parts
 ### How the UML diagrams helped
 the diagrams help you take a look at your project in general which would give you a clear idea about how the user experience would be with your website / application 
 some stuff i noticed after only drawing the diagram :
-    1 - owner are composed of pets so deleting the owner would also mean the deleting of the pets
-    2 - the controller always take the informations from the repository 
-    3 - if the page number in vet tab is less than 0 of more than 99 it redircts the user to the page number 1
+1. owner are composed of pets so deleting the owner would also mean the deleting of the pets
+2. the controller always take the informations from the repository 
+3. if the page number in vet tab is less than 0 of more than the max it redircts the user to the page number 1
 
 ### Room for improvement
 there is plenty room of imporvement such as adding login and user roles so only authorized staff would be able to add owners 
